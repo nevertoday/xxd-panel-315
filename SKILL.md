@@ -1,6 +1,6 @@
 ---
 name: xxd-panel-315
-description: "Create XXD Panel 315 raster artwork: a faithful photograph paired with one folk-modern symbolic logo cut and screen-printed as a cultural badge. Accepts one image or a directory batch and supports top-bottom, left-right, design-only and four-device wallpaper outputs; multiple ratios or exact sizes; prompt-generated, user-exact or text-free typography. Use whenever the user invokes xxd-panel-315 or asks for this 民艺标识 style."
+description: "XXD Panel 315｜Folk Identity Mark: keeps the photo and condenses its subject into one folk-modern symbolic mark — just one outline, posture, structure, object, natural form or meaningful fragment, rendered in silhouette, a few flat colour blocks, simple lines and positive-negative space, shape before detail, slightly naive proportions. Paper-cut edges, screenprint texture, paper grain, uneven ink and slight misregistration; one main colour, one support colour and a little accent in warm folk hues; the mark may float small, sit off-centre, touch an edge or be cropped, with a very short name or label in a small hand-printed type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-315 or asks for a folk-modern logo, cut-paper cultural badge or screenprinted identity symbol from a photo."
 ---
 
 # XXD Panel 315

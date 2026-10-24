@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 315｜Folk Identity Mark: keeps the photo and condenses its subject into one folk-modern symbolic mark — just one outline, posture, structure, object, natural form or meaningful fragment, rendered in silhouette, a few flat colour blocks, simple lines and positive-negative space, shape before detail, slightly naive proportions. Paper-cut edges, screenprint texture, paper grain, uneven ink and slight misregistration; one main colour, one support colour and a little accent in warm folk hues; the mark may float small, sit off-centre, touch an edge or be cropped, with a very short name or label in a small hand-printed type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-315 or asks for a folk-modern logo, cut-paper cultural badge or screenprinted identity symbol from a photo.",
+  "short_description": "民艺标识：把照片里一个轮廓、姿态或局部收成剪纸丝网质感的民艺文化标识",
+  "zh-CN": {
+    "name": "民艺标识",
+    "tagline": "保留原照片，把一个轮廓、姿态或局部收成剪纸丝网的民艺文化标识。",
+    "look": "照片保持原样，设计部分只取一个点：一个轮廓、一种姿态、一处结构、一件物体，或者一个有象征意义的局部，用剪影、少量色块、简化线条和正负形做成标识，形状先于细节，比例略稚拙。边缘像剪纸，有丝网纹理、纸纹、不均匀油墨和轻微套印偏差。颜色是一个主色、一个辅助色加少量强调，如粉蓝、植物绿、珊瑚红、暖黄、象牙白、砖红。标识可以悬在大片空白里，也可以偏心、贴边或被裁切；旁边一个极短的名字或标签，像展签上的小字。",
+    "traits": [
+      "民艺现代",
+      "剪纸丝网",
+      "形状优先",
+      "一主一辅",
+      "文化徽章"
+    ],
+    "good": [
+      "能用一个局部代表整体的照片：一扇拱窗、一只手、一片荷叶、鸟的翅膀",
+      "姿态或结构很有特点的主体：伸懒腰的猫、弯曲的老桥、晾晒的渔网",
+      "想做成展览视觉、出版物标识或文创包装图形的照片"
+    ],
+    "poor": [
+      "必须讲完整故事或保留环境的照片：家庭聚会、旅行全景",
+      "细节才是重点的照片：刺绣纹样特写、机械表盘",
+      "想要光滑矢量、3D、卡通 Logo 或商业吉祥物的效果"
+    ]
+  },
+  "en": {
+    "name": "Folk Identity Mark",
+    "tagline": "Keeps your photo and turns one outline, pose or fragment into a cut-paper, screenprinted folk identity mark.",
+    "look": "The photo stays as it is. The design takes just one thing: an outline, a pose, a structure, an object or a meaningful fragment, made into a mark with silhouette, a few colour blocks, simple lines and positive-negative space; shape comes before detail and proportions are slightly naive. Edges look cut from paper, with screenprint texture, paper grain, uneven ink and slight misregistration. Colour is one main hue, one support hue and a little accent, such as powder blue, plant green, coral, warm yellow, ivory or brick red. The mark may hang in wide whitespace or sit off-centre, against an edge or cropped, with one very short name or label beside it like the small print on an exhibition card.",
+    "traits": [
+      "Folk modern",
+      "Cut paper and screenprint",
+      "Shape first",
+      "One main, one support",
+      "Cultural badge"
+    ],
+    "good": [
+      "Photos where one part can stand for the whole: an arched window, a hand, a lotus leaf, a bird's wing",
+      "Subjects with a distinctive pose or structure: a stretching cat, a curved old bridge, fishing nets drying",
+      "Photos you want as exhibition graphics, a publication mark or packaging for cultural products"
+    ],
+    "poor": [
+      "Photos that must tell a whole story or keep their setting: family gatherings, travel panoramas",
+      "Photos where the detail is the point: close-ups of embroidery, watch dials",
+      "Wanting glossy vector, 3D, a cartoon logo or a commercial mascot"
+    ]
+  },
+  "ja": {
+    "name": "民藝の標章",
+    "tagline": "写真はそのままに、ひとつの輪郭や姿勢、部分を、切り絵とシルクスクリーンの民藝の標章にします。",
+    "look": "写真はそのまま残し、デザイン側はひとつだけを取り出します。輪郭、姿勢、構造、物、あるいは意味のある部分を、シルエット、少しの色面、簡略な線、図と地の関係で標章にし、細部より形を優先して比率は少し素朴にします。縁は切り絵のようで、シルクスクリーンの質感、紙の粒子、インクのむら、わずかな版ずれがあります。色はメイン一色とサブ一色に少しの差し色で、パウダーブルー、植物の緑、コーラル、暖かい黄、アイボリー、レンガ色などです。標章は広い余白に浮かべても、端に寄せても、縁に接しても、切れていてもよく、横に展示ラベルの小さな文字のような短い名前や表記を添えます。",
+    "traits": [
+      "民藝モダン",
+      "切り絵とシルクスクリーン",
+      "形が先",
+      "メインとサブ",
+      "文化のバッジ"
+    ],
+    "good": [
+      "一部分で全体を表せる写真：アーチ窓、手、蓮の葉、鳥の翼",
+      "姿勢や構造に特徴のある主役：伸びをする猫、弧を描く古い橋、干してある漁網",
+      "展覧会のビジュアル、出版物のマーク、文化グッズのパッケージにしたい写真"
+    ],
+    "poor": [
+      "物語全体や周りの環境を残したい写真：家族の集まり、旅のパノラマ",
+      "細部こそが見どころの写真：刺繍の文様の接写、機械式時計の文字盤",
+      "なめらかなベクター、3D、キャラクターロゴ、商業的なマスコットを求める場合"
+    ]
+  },
+  "ko": {
+    "name": "민예 표지",
+    "tagline": "원래 사진은 그대로 두고, 윤곽 하나나 자세 하나, 일부분 하나를 종이 오림 실크스크린 민예 표지로 만듭니다.",
+    "look": "사진은 그대로 두고, 디자인 쪽은 딱 하나만 가져옵니다. 윤곽, 자세, 구조, 물건, 혹은 의미 있는 일부분을 실루엣, 색면 몇 개, 단순한 선, 양형과 음형으로 표지로 만들며, 세부보다 형태가 먼저이고 비율은 조금 소박합니다. 가장자리는 종이를 오린 듯하고 실크스크린 질감, 종이 결, 고르지 않은 잉크, 살짝 어긋난 판이 있습니다. 색은 주색 하나, 보조색 하나에 약간의 강조색으로, 파우더 블루, 식물 초록, 코랄, 따뜻한 노랑, 아이보리, 벽돌색 등을 씁니다. 표지는 넓은 여백에 떠 있어도, 한쪽으로 치우치거나 가장자리에 붙거나 잘려도 되며, 옆에 전시 라벨의 작은 글씨 같은 짧은 이름이나 표기를 붙입니다.",
+    "traits": [
+      "민예 모던",
+      "종이 오림과 실크스크린",
+      "형태 우선",
+      "주색과 보조색",
+      "문화 배지"
+    ],
+    "good": [
+      "일부분으로 전체를 말할 수 있는 사진: 아치형 창, 손, 연잎, 새의 날개",
+      "자세나 구조가 독특한 주인공: 기지개 켜는 고양이, 휘어진 옛 다리, 널어 둔 그물",
+      "전시 그래픽, 출판물 마크, 문화 상품 포장 그래픽으로 쓰고 싶은 사진"
+    ],
+    "poor": [
+      "이야기 전체나 주변 환경을 남겨야 하는 사진: 가족 모임, 여행 파노라마",
+      "세부가 핵심인 사진: 자수 문양 접사, 기계식 시계 다이얼",
+      "매끈한 벡터, 3D, 캐릭터 로고, 상업 마스코트를 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "علامة هوية شعبية",
+    "tagline": "يحتفظ بصورتك ويحوّل خطاً خارجياً أو وضعية أو جزءاً واحداً إلى علامة هوية شعبية بالورق المقصوص والشاشة الحريرية.",
+    "look": "تبقى الصورة كما هي، ولا يأخذ التصميم إلا شيئاً واحداً: خطاً خارجياً أو وضعية أو بنية أو غرضاً أو جزءاً ذا دلالة، ويصوغه علامةً بالصورة الظلية وبضع مساحات لونية وخطوط بسيطة وتبادل الشكل والفراغ؛ الشكل قبل التفاصيل، والنِّسب فيها سذاجة خفيفة. تبدو الحواف مقصوصة من الورق، مع ملمس الشاشة الحريرية وحبيبات الورق وحبر غير متساوٍ وانزياح طفيف. الألوان لون رئيسي ولون مساند ولمسة بسيطة، مثل الأزرق الباهت والأخضر النباتي والمرجاني والأصفر الدافئ والعاجي والأحمر الطوبي. قد تطفو العلامة صغيرة في فراغ واسع أو تبتعد عن المركز أو تلامس الحافة أو تُقطع، وبجانبها اسم أو وسم قصير جداً كالخط الصغير على بطاقة معرض.",
+    "traits": [
+      "شعبي حديث",
+      "ورق مقصوص وشاشة حريرية",
+      "الشكل أولاً",
+      "رئيسي ومساند",
+      "شارة ثقافية"
+    ],
+    "good": [
+      "صور يمكن لجزء منها أن يمثل الكل: نافذة مقوّسة، يد، ورقة لوتس، جناح طائر",
+      "عناصر ذات وضعية أو بنية مميزة: قطة تتمطّى، جسر قديم منحنٍ، شباك صيد منشورة",
+      "صور تريدها تصميماً لمعرض أو علامةً لمطبوعة أو رسماً لتغليف منتجات ثقافية"
+    ],
+    "poor": [
+      "صور يجب أن تروي قصة كاملة أو تحتفظ بمحيطها: التجمعات العائلية، المشاهد البانورامية للرحلات",
+      "صور تكون التفاصيل فيها هي الأساس: لقطات قريبة لنقوش التطريز، مينا الساعات",
+      "الرغبة في رسم متجهي لامع أو مجسّم أو شعار كرتوني أو تميمة تجارية"
+    ]
+  }
+}
