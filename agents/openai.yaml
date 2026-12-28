@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 315"
-  short_description: "民艺标识：把照片里一个轮廓、姿态或局部收成剪纸丝网质感的民艺文化标识"
+  short_description: "露白粗色块·手工丝网印·原浆纸杯套：把照片里一个轮廓、姿态或局部收成剪纸丝网质感的民艺文化标识"
   default_prompt: "Use $xxd-panel-315 to turn my photo into Folk Identity Mark artwork."

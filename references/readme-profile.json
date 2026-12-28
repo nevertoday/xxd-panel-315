@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 315｜Folk Identity Mark: keeps the photo and condenses its subject into one folk-modern symbolic mark — just one outline, posture, structure, object, natural form or meaningful fragment, rendered in silhouette, a few flat colour blocks, simple lines and positive-negative space, shape before detail, slightly naive proportions. Paper-cut edges, screenprint texture, paper grain, uneven ink and slight misregistration; one main colour, one support colour and a little accent in warm folk hues; the mark may float small, sit off-centre, touch an edge or be cropped, with a very short name or label in a small hand-printed type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-315 or asks for a folk-modern logo, cut-paper cultural badge or screenprinted identity symbol from a photo.",
-  "short_description": "民艺标识：把照片里一个轮廓、姿态或局部收成剪纸丝网质感的民艺文化标识",
+  "short_description": "露白粗色块·手工丝网印·原浆纸杯套：把照片里一个轮廓、姿态或局部收成剪纸丝网质感的民艺文化标识",
   "zh-CN": {
-    "name": "民艺标识",
+    "name": "露白粗色块·手工丝网印·原浆纸杯套",
+    "old_name": "民艺标识",
+    "open": "整幅画面被收成了几块斑驳的颜色，落在带草屑的粗纸上，像手刻橡皮章拓出来的风物小印。",
+    "points": [
+      {
+        "title": "整片蓝天缩成了一个圆",
+        "text": "黑沙滩那张把蓝天换成了灰蓝，一边铺在脚下当水纹，一边在右上角缩成个小圆盘。跟这个小圆盘一比，远处的黑礁石倒显得近在手边了。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "直水柱旁的小弯弧",
+        "text": "广场喷泉那张，小孩弯腰伸手，正去摸脚边喷出来的一股水。旁边错落立着的水柱都直往天上冲，偏偏手边这股矮矮地弯着。这么一歪，喷泉就从摆设变成了能玩水的地方。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "先把照片里最扎眼的一样挑出来，切成剪纸那样的大块，再从原图里借一个主色、一个辅色，加一点强调色铺上去，留着纸底当细缝。最后加上不匀的油墨，让色块漏出些白点，看着就不平了。",
+    "trick_prompt": "粗纤维米色纸底，主体概括为剪纸大色块，借原图颜色定主色、辅色和少量强调色，手工套印，带不匀油墨漏白与毛边，四周大留白，角落配细小印刷体短字。",
+    "when": "照片里外形轮廓清楚的时候用：尖顶松树、枝头的大果子，或者海里的尖礁石。",
     "tagline": "保留原照片，把一个轮廓、姿态或局部收成剪纸丝网的民艺文化标识。",
     "look": "照片保持原样，设计部分只取一个点：一个轮廓、一种姿态、一处结构、一件物体，或者一个有象征意义的局部，用剪影、少量色块、简化线条和正负形做成标识，形状先于细节，比例略稚拙。边缘像剪纸，有丝网纹理、纸纹、不均匀油墨和轻微套印偏差。颜色是一个主色、一个辅助色加少量强调，如粉蓝、植物绿、珊瑚红、暖黄、象牙白、砖红。标识可以悬在大片空白里，也可以偏心、贴边或被裁切；旁边一个极短的名字或标签，像展签上的小字。",
     "traits": [
