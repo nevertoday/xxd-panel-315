@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 315｜Folk Identity Mark
+# XXD Panel 315｜White-Gap Blocks · Hand-Pulled Screenprint · Paper Cup Sleeve
 
 **Keeps your photo and turns one outline, pose or fragment into a cut-paper, screenprinted folk identity mark.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The whole image is pared down to a few mottled blocks of colour on coarse paper flecked with bits of straw, like a little landscape print made with a hand-carved rubber stamp.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="A whole blue sky shrunk to a circle"><br><strong>A whole blue sky shrunk to a circle</strong><br>In the black-sand beach image, the blue sky has turned grey-blue: part of it spreads underfoot as ripples, while another part shrinks to a small disc in the upper right. Beside that little disc, the dark rocks in the distance seem close enough to touch.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="A little curved stream beside the straight jets"><br><strong>A little curved stream beside the straight jets</strong><br>In the fountain-square image, a child bends down and reaches out to touch a jet of water spurting up by their feet. The other water jets stand at uneven intervals and shoot straight into the sky, while this one beside the child bends low. That little bend turns the fountain from a display into a place to play with water.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Pick out the most eye-catching thing in the photo and simplify it into large paper-cut shapes. Borrow one main colour and one supporting colour from the original photo, then add a small accent colour and lay them in, leaving the paper showing as fine gaps. Finish with uneven ink coverage so little white flecks show through the colour blocks and keep them from looking flat.
+
+Copy this line:
+
+> Coarse-fibre beige paper, subject simplified into large paper-cut colour blocks, main and supporting colours borrowed from the original photo with a small accent colour, hand-pulled screenprint overprint, uneven ink coverage with white flecks showing through and rough edges, generous white space around the edges, a tiny line of printed text in a corner.
+
+**When to use it:** Use this when the photo has a clear outline: a pointed pine tree, a large fruit on a branch, or a sharp reef in the sea.
+
+**Formerly:** Folk Identity Mark<br>**Keywords:** Folk modern · Cut paper and screenprint · Shape first · One main, one support · Cultural badge
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 315 prompt.
 
-- **What it looks like:** The photo stays as it is. The design takes just one thing: an outline, a pose, a structure, an object or a meaningful fragment, made into a mark with silhouette, a few colour blocks, simple lines and positive-negative space; shape comes before detail and proportions are slightly naive. Edges look cut from paper, with screenprint texture, paper grain, uneven ink and slight misregistration. Colour is one main hue, one support hue and a little accent, such as powder blue, plant green, coral, warm yellow, ivory or brick red. The mark may hang in wide whitespace or sit off-centre, against an edge or cropped, with one very short name or label beside it like the small print on an exhibition card.
-- **Keywords:** Folk modern · Cut paper and screenprint · Shape first · One main, one support · Cultural badge
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

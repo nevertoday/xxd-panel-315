@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 315｜Folk Identity Mark: keeps the photo and condenses its subject into one folk-modern symbolic mark — just one outline, posture, structure, object, natural form or meaningful fragment, rendered in silhouette, a few flat colour blocks, simple lines and positive-negative space, shape before detail, slightly naive proportions. Paper-cut edges, screenprint texture, paper grain, uneven ink and slight misregistration; one main colour, one support colour and a little accent in warm folk hues; the mark may float small, sit off-centre, touch an edge or be cropped, with a very short name or label in a small hand-printed type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-315 or asks for a folk-modern logo, cut-paper cultural badge or screenprinted identity symbol from a photo.",
+  "skill_description": "XXD Panel 315｜White-Gap Blocks · Hand-Pulled Screenprint · Paper Cup Sleeve: keeps the photo and condenses its subject into one folk-modern symbolic mark — just one outline, posture, structure, object, natural form or meaningful fragment, rendered in silhouette, a few flat colour blocks, simple lines and positive-negative space, shape before detail, slightly naive proportions. Paper-cut edges, screenprint texture, paper grain, uneven ink and slight misregistration; one main colour, one support colour and a little accent in warm folk hues; the mark may float small, sit off-centre, touch an edge or be cropped, with a very short name or label in a small hand-printed type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-315 or asks for a folk-modern logo, cut-paper cultural badge or screenprinted identity symbol from a photo. Formerly Folk Identity Mark.",
   "short_description": "露白粗色块·手工丝网印·原浆纸杯套：把照片里一个轮廓、姿态或局部收成剪纸丝网质感的民艺文化标识",
   "zh-CN": {
     "name": "露白粗色块·手工丝网印·原浆纸杯套",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Folk Identity Mark",
+    "name": "White-Gap Blocks · Hand-Pulled Screenprint · Paper Cup Sleeve",
+    "old_name": "Folk Identity Mark",
+    "open": "The whole image is pared down to a few mottled blocks of colour on coarse paper flecked with bits of straw, like a little landscape print made with a hand-carved rubber stamp.",
+    "points": [
+      {
+        "title": "A whole blue sky shrunk to a circle",
+        "text": "In the black-sand beach image, the blue sky has turned grey-blue: part of it spreads underfoot as ripples, while another part shrinks to a small disc in the upper right. Beside that little disc, the dark rocks in the distance seem close enough to touch.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "A little curved stream beside the straight jets",
+        "text": "In the fountain-square image, a child bends down and reaches out to touch a jet of water spurting up by their feet. The other water jets stand at uneven intervals and shoot straight into the sky, while this one beside the child bends low. That little bend turns the fountain from a display into a place to play with water.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "Pick out the most eye-catching thing in the photo and simplify it into large paper-cut shapes. Borrow one main colour and one supporting colour from the original photo, then add a small accent colour and lay them in, leaving the paper showing as fine gaps. Finish with uneven ink coverage so little white flecks show through the colour blocks and keep them from looking flat.",
+    "trick_prompt": "Coarse-fibre beige paper, subject simplified into large paper-cut colour blocks, main and supporting colours borrowed from the original photo with a small accent colour, hand-pulled screenprint overprint, uneven ink coverage with white flecks showing through and rough edges, generous white space around the edges, a tiny line of printed text in a corner.",
+    "when": "Use this when the photo has a clear outline: a pointed pine tree, a large fruit on a branch, or a sharp reef in the sea.",
     "tagline": "Keeps your photo and turns one outline, pose or fragment into a cut-paper, screenprinted folk identity mark.",
     "look": "The photo stays as it is. The design takes just one thing: an outline, a pose, a structure, an object or a meaningful fragment, made into a mark with silhouette, a few colour blocks, simple lines and positive-negative space; shape comes before detail and proportions are slightly naive. Edges look cut from paper, with screenprint texture, paper grain, uneven ink and slight misregistration. Colour is one main hue, one support hue and a little accent, such as powder blue, plant green, coral, warm yellow, ivory or brick red. The mark may hang in wide whitespace or sit off-centre, against an edge or cropped, with one very short name or label beside it like the small print on an exhibition card.",
     "traits": [
@@ -63,14 +80,31 @@
     ]
   },
   "ja": {
-    "name": "民藝の標章",
-    "tagline": "写真はそのままに、ひとつの輪郭や姿勢、部分を、切り絵とシルクスクリーンの民藝の標章にします。",
+    "name": "白抜け色面・手刷りシルクスクリーン・紙カップスリーブ",
+    "old_name": "民藝の標章",
+    "open": "画面全体を、かすれた色のかたまり数個にぎゅっとまとめ、草くずの混じったざら紙にのせています。手彫りの消しゴムはんこで刷った、小さな風景版画のようです。",
+    "points": [
+      {
+        "title": "青空まるごと、ひとつの円に",
+        "text": "黒い砂浜の絵では、青空を灰青色に変え、その一部を足元に水紋のように広げ、右上には小さな円盤に縮めています。この円盤と比べると、遠くの黒い岩礁が手の届きそうな近さに感じられます。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "まっすぐな水柱のそばに、小さな弧",
+        "text": "広場の噴水の絵では、子どもが腰をかがめ、足元から噴き出す水に手を伸ばしています。周りの水柱は高くまっすぐ空へ向かうのに、手元の水だけは低く弧を描いています。この曲がりひとつで、噴水が飾りから水遊びのできる場所に変わります。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "まず写真の中でいちばん目を引くものを選び、切り紙のような大きな形にまとめます。元の写真からメインの色を1色、補助の色を1色拾い、アクセントカラーを少し足して塗り、紙の地を細いすき間として残します。最後にムラのあるインクを加え、色面から白い点が抜けるようにし、色面に凹凸があるように見せます。",
+    "trick_prompt": "繊維の粗い生成り色の紙、主役を切り紙のような大きな色面にまとめる、元の写真の色からメインの色と補助の色を決めて少量のアクセントカラーを加える、手刷りシルクスクリーンの重ね刷り、ムラのあるインクによる白抜けと毛羽立った縁、四辺に大きな余白、隅に小さな印刷体の短い文字。",
+    "when": "写真の輪郭がはっきりしているときに使います。先の尖った松の木、枝先の大きな実、海に立つ尖った岩礁などです。",
+    "tagline": "元の写真を残しながら、輪郭・ポーズ・部分のいずれかを、切り紙とシルクスクリーンで民芸風の文化シンボルにまとめます。",
     "look": "写真はそのまま残し、デザイン側はひとつだけを取り出します。輪郭、姿勢、構造、物、あるいは意味のある部分を、シルエット、少しの色面、簡略な線、図と地の関係で標章にし、細部より形を優先して比率は少し素朴にします。縁は切り絵のようで、シルクスクリーンの質感、紙の粒子、インクのむら、わずかな版ずれがあります。色はメイン一色とサブ一色に少しの差し色で、パウダーブルー、植物の緑、コーラル、暖かい黄、アイボリー、レンガ色などです。標章は広い余白に浮かべても、端に寄せても、縁に接しても、切れていてもよく、横に展示ラベルの小さな文字のような短い名前や表記を添えます。",
     "traits": [
-      "民藝モダン",
-      "切り絵とシルクスクリーン",
-      "形が先",
-      "メインとサブ",
+      "民芸モダン",
+      "切り紙・シルクスクリーン",
+      "形を優先",
+      "主役ひとつ、脇役ひとつ",
       "文化のバッジ"
     ],
     "good": [
@@ -85,14 +119,31 @@
     ]
   },
   "ko": {
-    "name": "민예 표지",
-    "tagline": "원래 사진은 그대로 두고, 윤곽 하나나 자세 하나, 일부분 하나를 종이 오림 실크스크린 민예 표지로 만듭니다.",
+    "name": "흰 점 색면 · 수작업 실크스크린 · 펄프 컵 슬리브",
+    "old_name": "민예 표지",
+    "open": "화면 전체를 얼룩진 몇 개의 색면으로 간추려 풀잎 부스러기가 섞인 거친 종이에 찍었어요. 손으로 깎은 고무도장으로 찍어 낸 작은 풍경 판화 같아요.",
+    "points": [
+      {
+        "title": "넓은 푸른 하늘이 작은 원 하나로",
+        "text": "검은 모래사장 그림에서는 푸른 하늘을 회청색으로 바꿔, 한쪽은 발밑에 물결무늬처럼 깔고 오른쪽 위에는 작은 원반 하나로 줄였어요. 이 작은 원반과 나란히 보니 멀리 있던 검은 바위가 손 닿을 만큼 가까워 보여요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "곧은 물줄기 곁의 작은 곡선",
+        "text": "광장 분수 그림에서는 아이가 허리를 굽혀 손을 뻗고, 발치에서 솟는 물줄기 하나를 만지려 해요. 옆에 엇갈려 선 물줄기들은 모두 하늘로 곧게 솟는데, 유독 손 곁의 물줄기 하나만 낮게 휘어 있어요. 이렇게 한 줄기가 휘어 있으니 분수가 장식에서 물놀이하는 곳으로 바뀌어요.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "먼저 사진에서 가장 눈에 띄는 것 하나를 골라 종이 오리기처럼 큼직한 색면으로 나눠요. 원본 사진에서 주색 하나와 보조색 하나를 가져오고 강조색을 조금 더해 칠한 다음, 종이 바탕이 가느다란 틈으로 남게 해요. 마지막에 잉크를 고르지 않게 찍어 색면 곳곳에 흰 점이 드러나게 하면 표면이 평평해 보이지 않아요.",
+    "trick_prompt": "거친 섬유가 보이는 미색 종이 바탕, 주인공을 종이 오리기 같은 큼직한 색면으로 단순화, 원본 사진의 색으로 주색과 보조색 및 소량의 강조색 정하기, 수작업 실크스크린 오버프린트, 고르지 않은 잉크로 흰 점과 거친 가장자리 드러내기, 사방에 넉넉한 여백, 모서리에 작은 인쇄체 짧은 글자",
+    "when": "사진 속 형태의 윤곽이 또렷할 때 써요. 뾰족한 꼭대기의 소나무, 가지에 달린 큰 열매, 바다의 뾰족한 암초에 잘 맞아요.",
+    "tagline": "원본 사진은 살리고, 윤곽이나 자세, 일부를 종이 오리기와 실크스크린으로 민예풍 문화 표식으로 다듬어요.",
     "look": "사진은 그대로 두고, 디자인 쪽은 딱 하나만 가져옵니다. 윤곽, 자세, 구조, 물건, 혹은 의미 있는 일부분을 실루엣, 색면 몇 개, 단순한 선, 양형과 음형으로 표지로 만들며, 세부보다 형태가 먼저이고 비율은 조금 소박합니다. 가장자리는 종이를 오린 듯하고 실크스크린 질감, 종이 결, 고르지 않은 잉크, 살짝 어긋난 판이 있습니다. 색은 주색 하나, 보조색 하나에 약간의 강조색으로, 파우더 블루, 식물 초록, 코랄, 따뜻한 노랑, 아이보리, 벽돌색 등을 씁니다. 표지는 넓은 여백에 떠 있어도, 한쪽으로 치우치거나 가장자리에 붙거나 잘려도 되며, 옆에 전시 라벨의 작은 글씨 같은 짧은 이름이나 표기를 붙입니다.",
     "traits": [
-      "민예 모던",
-      "종이 오림과 실크스크린",
+      "민예와 현대의 만남",
+      "종이 오리기와 실크스크린",
       "형태 우선",
-      "주색과 보조색",
+      "주요 형태 하나와 보조 형태 하나",
       "문화 배지"
     ],
     "good": [
@@ -107,14 +158,31 @@
     ]
   },
   "ar": {
-    "name": "علامة هوية شعبية",
-    "tagline": "يحتفظ بصورتك ويحوّل خطاً خارجياً أو وضعية أو جزءاً واحداً إلى علامة هوية شعبية بالورق المقصوص والشاشة الحريرية.",
+    "name": "كتل تكشف البياض · طباعة حريرية يدوية · غلاف كوب من ورق خام",
+    "old_name": "علامة هوية شعبية",
+    "open": "تُختزل اللوحة كلها إلى كتل قليلة من الألوان المرقّطة، فوق ورق خشن يتخلله فتات ألياف نباتية، كأنها طبعة صغيرة لمشهد طبيعي صُنعت بختم مطاطي محفور يدوياً.",
+    "points": [
+      {
+        "title": "سماء زرقاء كاملة تختزل إلى قرص",
+        "text": "في صورة الشاطئ ذي الرمال السوداء، صارت السماء رمادية مزرقة؛ يمتد جزء منها تحت الأقدام كتموجات الماء، ويتقلص جزء آخر إلى قرص صغير في الزاوية العليا اليمنى. وبالمقارنة مع هذا القرص، تبدو الصخور السوداء البعيدة قريبةً من اليد.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "قوس صغير بجوار أعمدة الماء المستقيمة",
+        "text": "في صورة نافورة الساحة، ينحني طفل ويمدّ يده ليلمس نفثة ماء تخرج عند قدميه. أعمدة الماء المتناثرة حوله تصعد مستقيمة إلى السماء، لكن النفثة القريبة من اليد تنحني وهي منخفضة. بهذا الميل، لا تعود النافورة مجرد منظر، بل تصبح مكاناً للعب بالماء.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "اختر أكثر عنصر يلفت النظر في الصورة، وحوّله إلى كتل كبيرة كقصاصات الورق. استعِر من الصورة الأصلية لوناً أساسياً ولوناً مساعداً، ثم أضف قليلاً من لون التأكيد؛ واترك لون الورق يظهر كفواصل رفيعة. في النهاية، أضف حبراً غير متساوٍ كي تظهر نقاط بيضاء متفرقة داخل الكتل، فلا تبدو الألوان مسطّحة.",
+    "trick_prompt": "خلفية من ورق عاجي خشن الألياف، اختزال العنصر الرئيسي إلى كتل لونية كبيرة كقصاصات الورق، استعارة اللون الأساسي واللون المساعد وقليل من لون التأكيد من الصورة الأصلية، طباعة حريرية يدوية متراكبة، حبر غير متساوٍ يكشف نقاطاً بيضاء مع حواف مهترئة، هوامش واسعة من كل الجهات، كلمات قصيرة صغيرة بخط طباعي في الزوايا.",
+    "when": "استخدم هذا الأسلوب عندما يكون محيط الشكل واضحاً في الصورة: أشجار صنوبر مدببة، أو ثمار كبيرة على الأغصان، أو صخور بحرية مدببة.",
+    "tagline": "يُبقي على الصورة الأصلية، ويحوّل محيطاً أو هيئةً أو جزءاً منها إلى شارة ثقافية بطابع فني شعبي معاصر، تجمع قصّ الورق والطباعة اليدوية بالشاشة الحريرية.",
     "look": "تبقى الصورة كما هي، ولا يأخذ التصميم إلا شيئاً واحداً: خطاً خارجياً أو وضعية أو بنية أو غرضاً أو جزءاً ذا دلالة، ويصوغه علامةً بالصورة الظلية وبضع مساحات لونية وخطوط بسيطة وتبادل الشكل والفراغ؛ الشكل قبل التفاصيل، والنِّسب فيها سذاجة خفيفة. تبدو الحواف مقصوصة من الورق، مع ملمس الشاشة الحريرية وحبيبات الورق وحبر غير متساوٍ وانزياح طفيف. الألوان لون رئيسي ولون مساند ولمسة بسيطة، مثل الأزرق الباهت والأخضر النباتي والمرجاني والأصفر الدافئ والعاجي والأحمر الطوبي. قد تطفو العلامة صغيرة في فراغ واسع أو تبتعد عن المركز أو تلامس الحافة أو تُقطع، وبجانبها اسم أو وسم قصير جداً كالخط الصغير على بطاقة معرض.",
     "traits": [
-      "شعبي حديث",
-      "ورق مقصوص وشاشة حريرية",
+      "طابع فني شعبي معاصر",
+      "قصّ الورق والطباعة بالشاشة الحريرية",
       "الشكل أولاً",
-      "رئيسي ومساند",
+      "عنصر رئيسي وآخر مساعد",
       "شارة ثقافية"
     ],
     "good": [
